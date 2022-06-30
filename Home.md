@@ -1,4 +1,4 @@
-# Home
+# SquareTree
 SquareTree is a Java library to create packet traffic of customized nodes and modules at the server-side. The application consists of several parts.
 
 * [SquareTree-Connector](https://github.com/APICodeYT/SquareTree/wiki/SquareTree---Connector) (client connect to server)
